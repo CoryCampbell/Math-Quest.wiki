@@ -20,6 +20,9 @@
 
 ![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/907508ac-c280-4fa1-a92b-ca259ad219e3)
 
-### Gear Page
+### Character Page
+
+![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/bf794658-3c8c-4585-8138-4584ac89488c)
+
 
 ### Shop Page
