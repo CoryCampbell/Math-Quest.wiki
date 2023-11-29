@@ -8,13 +8,12 @@
     a MathQuest Account via 
   a sign-up form.
     * While I'm on the ```/signup``` page:
-      * On a simple and user-friendly form; I would ```ONLY``` like to give my child's first name, username, 
-        and 
-        password to protect my child's identity.
+      * On a simple and user-friendly form; I ```ONLY``` want to give my child's first name, username, 
+        and password to protect my child's identity.
       * After signing up successfully, I would like the website to automatically log me in.
 
     * When invalid data is entered on the sign-up form:
-      * I would like the website to visually show me what validations failed to pass, and repopulate my valid 
+      * I want the website to visually show me what validations failed to pass, and repopulate my valid 
         information on the form.
       * That way, I don't have to fill out the form again in the areas that passed.
 
