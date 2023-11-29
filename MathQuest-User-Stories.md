@@ -41,6 +41,7 @@
   * When I'm logged in to MathQuest, I want to be able to log out of my account by clicking an easy to find 
     button in my Navigation Bar.
 
-### Feature 1
+### Feature 1 - Character
+  * When I'm logged in to MathQuest, I want to be able to select which character I want to play with.
 
-### Feature 2
+### Feature 2 - Adventure
