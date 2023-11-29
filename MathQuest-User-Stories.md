@@ -41,7 +41,16 @@
   * When I'm logged in to MathQuest, I want to be able to log out of my account by clicking an easy to find 
     button in my Navigation Bar.
 
-# Feature 1 - Character
-  * When I'm logged in to MathQuest, I want to be able to select which character I want to play with.
+# Feature 1 - Character (CRUD)
+  * When I'm logged in to MathQuest, I want to be able to create a new character or select an existing character to play with.
+  * After I have selected a character, I want to be able to view that character on a page that shows me my characters level, coins owned, maximum health, inventory, and gear.
+  * While viewing my characters page, I want to be able to edit my characters name.
+  * While viewing my characters page, I want to be able to delete that character.
 
-# Feature 2 - Adventure
+# Feature 2 - Adventure (CRU)
+  * After I have selected a character, I want to be able to click on a button to start a new adventure.
+  * I want the Adventure to explain to me what an "adventure" is and how to navigate my way through the page.
+  * During an Adventure, I want to be able to solve math problems to gain experience points.
+  * During an Adventure, I want to be able to lose health points if I get a math problem wrong.
+  * After completing an Adventure, I want to be able to see how many coins I earned for completing the 
+    adventure.
