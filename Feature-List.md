@@ -24,3 +24,9 @@ MathQuest is a site where students can practice their math skills all while leve
 ## 4. Quests
   - Logged in users should be able to view their quests and completed quests. (achievements)
   - Logged in users should be able to update their quests by completing tasks during adventure.
+
+
+# Bonus Features
+  - Dungeons (endless mode)
+  - Leaderboard
+  - Statistics
