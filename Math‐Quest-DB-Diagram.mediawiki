@@ -1,2 +1,2 @@
 
-![Math-Quest Diagram](https://github.com/CoryCampbell/Math-Quest/assets/110738538/7909a331-5ed4-4d97-ab7a-277e73cf0599)
+![Math-Quest Diagram](https://github.com/CoryCampbell/Math-Quest/blob/main/frontend/static/Math-Quest%20Diagram.png)
