@@ -40,3 +40,7 @@
 
   * When I'm logged in to MathQuest, I want to be able to log out of my account by clicking an easy to find 
     button in my Navigation Bar.
+
+### Feature 1
+
+### Feature 2
