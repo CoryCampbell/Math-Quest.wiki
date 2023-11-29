@@ -4,5 +4,14 @@
 
 ### Sign Up
 
-* As an unregistered and unauthorized user, I want to be able to sign up for a MathQuest Account via a sign-up form.
+* As an unregistered and unauthorized user, I want to be able to sign up my child for a MathQuest Account via a sign-up form.
   * While I'm on the ```/signup``` page:
+    * On a simple and user-friendly form; I would only like to give my child's first name, username, and 
+      password to protect my child's identity.
+    * After signing up successfully, I would like the website to automatically log me in.
+
+  * When invalid data is entered on the sign-up form:
+    * I would like the website to visually show me what validations failed to pass, and repopulate my valid 
+      information on the form.
+
+   
