@@ -24,5 +24,6 @@
 
 ![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/bf794658-3c8c-4585-8138-4584ac89488c)
 
-
 ### Shop Page
+
+![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/1490138b-045f-4ad0-8cac-0016123a7d53)
