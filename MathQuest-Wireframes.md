@@ -12,9 +12,9 @@
 
 ![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/4a43e1df-f763-4d8a-ba7c-c912f884ea8e)
 
-### Sign-up Page
-
 ### Home Page
+
+![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/63189abc-93da-4736-ab49-b903603ecc68)
 
 ### Adventure Page
 
