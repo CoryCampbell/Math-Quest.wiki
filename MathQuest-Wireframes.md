@@ -2,7 +2,7 @@
 
 ### Landing Page
 
-![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/1e53b8fc-3b33-44d5-8c6b-31f1a15b81b3)
+![image](https://github.com/CoryCampbell/Math-Quest/assets/110738538/3e169f15-55d4-4c88-912e-31439bc862fd)
 
 ### Sign-up Page
 
