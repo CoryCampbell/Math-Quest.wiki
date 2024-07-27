@@ -1,6 +1,6 @@
 Welcome to the Math-Quest wiki!
 
-[MathQuest Features List](https://github.com/CoryCampbell/Math-Quest/wiki/MathQuest-Feature-List)
+[MathQuest Features List](https://github.com/CoryCampbell/Math-Quest/wiki/MathQuest-Features-List)
 
 [MathQuest DB Diagram](https://github.com/CoryCampbell/Math-Quest/wiki/MathQuest-DB-Diagram)
 
